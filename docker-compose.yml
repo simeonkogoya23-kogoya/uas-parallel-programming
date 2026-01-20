@@ -1,0 +1,6 @@
+version: "3"
+services:
+  uas_app:
+    build: .
+    ports:
+      - "8123:8123"
